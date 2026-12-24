@@ -1,0 +1,33 @@
+{
+  "name": "stealth-crawl",
+  "version": "0.1.0",
+  "description": "Stealth browser fetch layer using Patchright — renders JS-heavy pages and bypasses anti-bot detection without paid crawling credits",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "stealth-crawl": "./cli.mjs"
+  },
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "scraper",
+    "stealth",
+    "patchright",
+    "playwright",
+    "anti-bot",
+    "web-scraping",
+    "headless-browser",
+    "firecrawl-alternative"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "patchright": "^1.49.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
